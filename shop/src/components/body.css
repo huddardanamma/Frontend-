@@ -1,0 +1,26 @@
+.dress{
+    height: 200px;
+    width: 200px;
+}
+   
+
+.card{
+    width: 250px;
+    height: 350px;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin: 5px;
+}
+   
+
+.buttonstyle{
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 5px; 
+}
+    
+
+

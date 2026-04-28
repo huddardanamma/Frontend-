@@ -1,0 +1,26 @@
+.face-image{
+height: 200px;
+width: 200px;
+border: zpx solid black;
+background-color:rgb(160, 101, 101) ;
+
+}
+.main-door{
+    text-align: center;
+    color: red;
+    background-color: rgb(192, 140, 140);
+    
+
+}
+.main-home{
+    text-align: center;
+
+
+}
+.main-order{
+    text-align: center;
+    color: red;
+
+}
+
+

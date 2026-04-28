@@ -1,0 +1,24 @@
+.middle{
+    background-image:url(https://png.pngtree.com/thumb_back/fh260/background/20230617/pngtree-online-shopping-in-bulgaria-comes-to-life-a-3d-rendering-for-image_3632526.jpg) ;
+    height: 50vh;
+    background-size: cover;
+}
+.main-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 100px;
+    gap: 20px;
+}
+.button1{
+    background-color:rgb(161, 163, 154);
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 10px;
+}
+.button2{
+    background-color: rgb(40, 168, 207);
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 10px;
+}
